@@ -1,0 +1,20 @@
+{% load static %}<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <title>Лабораторна 6</title>
+  <link rel="stylesheet" href="{% static 'notes/style.css' %}">
+</head>
+<body>
+  <h1>Мої нотатки</h1>
+  <p class="info">Версія <b>{{ version }}</b> · середовище <b>{{ stage }}</b></p>
+  <form method="post">
+    {% csrf_token %}
+    <input name="text" maxlength="200" placeholder="Нова нотатка" required autofocus>
+    <button>Додати</button>
+  </form>
+  <ul>
+    {% for note in notes %}<li>{{ note.text }}</li>{% empty %}<li>Поки що порожньо</li>{% endfor %}
+  </ul>
+</body>
+</html>

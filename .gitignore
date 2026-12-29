@@ -1,0 +1,11 @@
+__pycache__/
+venv/
+.venv/
+.env
+data/
+static_collected/
+vendor/
+.bundle/
+log/
+.vagrant/
+.DS_Store

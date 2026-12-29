@@ -4,7 +4,7 @@ from django.shortcuts import redirect, render
 
 from .models import Note
 
-VERSION = "2.0"
+VERSION = "1.0"
 
 
 def index(request):
